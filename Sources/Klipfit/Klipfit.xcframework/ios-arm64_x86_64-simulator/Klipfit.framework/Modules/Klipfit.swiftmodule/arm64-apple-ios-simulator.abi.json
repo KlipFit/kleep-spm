@@ -378,7 +378,7 @@
           {
             "kind": "Function",
             "name": "loadView",
-            "printedName": "loadView(productID:retailerName:language:trackingID:customerID:stocks:isBodyScanEnabled:gender:sizeLabels:onResult:)",
+            "printedName": "loadView(productID:retailerName:language:trackingID:customerID:stocks:isBodyScanEnabled:gender:sizeLabels:onResult:onSimilarProductSelected:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -545,11 +545,38 @@
                   }
                 ],
                 "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "((Klipfit.KleepSimilarProduct) -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Klipfit.KleepSimilarProduct) -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "KleepSimilarProduct",
+                        "printedName": "Klipfit.KleepSimilarProduct",
+                        "usr": "s:7Klipfit19KleepSimilarProductV"
+                      }
+                    ]
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
               }
             ],
             "declKind": "Func",
-            "usr": "s:7Klipfit26KlipftNavigationControllerC8loadView9productID12retailerName8language08trackingH008customerH06stocks17isBodyScanEnabled6gender10sizeLabels8onResultACSgSS_SSAA17KleepLanguageCodeOS2SSDySSSbGSgSbAA0X6GenderOSgSDyS2SGSgySS_SStcSgtFZ",
-            "mangledName": "$s7Klipfit26KlipftNavigationControllerC8loadView9productID12retailerName8language08trackingH008customerH06stocks17isBodyScanEnabled6gender10sizeLabels8onResultACSgSS_SSAA17KleepLanguageCodeOS2SSDySSSbGSgSbAA0X6GenderOSgSDyS2SGSgySS_SStcSgtFZ",
+            "usr": "s:7Klipfit26KlipftNavigationControllerC8loadView9productID12retailerName8language08trackingH008customerH06stocks17isBodyScanEnabled6gender10sizeLabels8onResult0V22SimilarProductSelectedACSgSS_SSAA17KleepLanguageCodeOS2SSDySSSbGSgSbAA11KleepGenderOSgSDyS2SGSgySS_SStcSgyAA05KleepxY0VcSgtFZ",
+            "mangledName": "$s7Klipfit26KlipftNavigationControllerC8loadView9productID12retailerName8language08trackingH008customerH06stocks17isBodyScanEnabled6gender10sizeLabels8onResult0V22SimilarProductSelectedACSgSS_SSAA17KleepLanguageCodeOS2SSDySSSbGSgSbAA11KleepGenderOSgSDyS2SGSgySS_SStcSgyAA05KleepxY0VcSgtFZ",
             "moduleName": "Klipfit",
             "static": true,
             "declAttributes": [
@@ -15785,6 +15812,385 @@
         ]
       },
       {
+        "kind": "TypeDecl",
+        "name": "KleepSimilarProduct",
+        "printedName": "KleepSimilarProduct",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "productID",
+            "printedName": "productID",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Klipfit19KleepSimilarProductV9productIDSSvp",
+            "mangledName": "$s7Klipfit19KleepSimilarProductV9productIDSSvp",
+            "moduleName": "Klipfit",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7Klipfit19KleepSimilarProductV9productIDSSvg",
+                "mangledName": "$s7Klipfit19KleepSimilarProductV9productIDSSvg",
+                "moduleName": "Klipfit",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "variantID",
+            "printedName": "variantID",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Klipfit19KleepSimilarProductV9variantIDSSSgvp",
+            "mangledName": "$s7Klipfit19KleepSimilarProductV9variantIDSSSgvp",
+            "moduleName": "Klipfit",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7Klipfit19KleepSimilarProductV9variantIDSSSgvg",
+                "mangledName": "$s7Klipfit19KleepSimilarProductV9variantIDSSSgvg",
+                "moduleName": "Klipfit",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "productURL",
+            "printedName": "productURL",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Foundation.URL?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "URL",
+                    "printedName": "Foundation.URL",
+                    "usr": "s:10Foundation3URLV"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Klipfit19KleepSimilarProductV10productURL10Foundation0F0VSgvp",
+            "mangledName": "$s7Klipfit19KleepSimilarProductV10productURL10Foundation0F0VSgvp",
+            "moduleName": "Klipfit",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Foundation.URL?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "URL",
+                        "printedName": "Foundation.URL",
+                        "usr": "s:10Foundation3URLV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7Klipfit19KleepSimilarProductV10productURL10Foundation0F0VSgvg",
+                "mangledName": "$s7Klipfit19KleepSimilarProductV10productURL10Foundation0F0VSgvg",
+                "moduleName": "Klipfit",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(productID:variantID:productURL:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "KleepSimilarProduct",
+                "printedName": "Klipfit.KleepSimilarProduct",
+                "usr": "s:7Klipfit19KleepSimilarProductV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Foundation.URL?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "URL",
+                    "printedName": "Foundation.URL",
+                    "usr": "s:10Foundation3URLV"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:7Klipfit19KleepSimilarProductV9productID07variantF00E3URLACSS_SSSg10Foundation0H0VSgtcfc",
+            "mangledName": "$s7Klipfit19KleepSimilarProductV9productID07variantF00E3URLACSS_SSSg10Foundation0H0VSgtcfc",
+            "moduleName": "Klipfit",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "hashValue",
+            "printedName": "hashValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:7Klipfit19KleepSimilarProductV9hashValueSivp",
+            "mangledName": "$s7Klipfit19KleepSimilarProductV9hashValueSivp",
+            "moduleName": "Klipfit",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:7Klipfit19KleepSimilarProductV9hashValueSivg",
+                "mangledName": "$s7Klipfit19KleepSimilarProductV9hashValueSivg",
+                "moduleName": "Klipfit",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "hash",
+            "printedName": "hash(into:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Hasher",
+                "printedName": "Swift.Hasher",
+                "paramValueOwnership": "InOut",
+                "usr": "s:s6HasherV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7Klipfit19KleepSimilarProductV4hash4intoys6HasherVz_tF",
+            "mangledName": "$s7Klipfit19KleepSimilarProductV4hash4intoys6HasherVz_tF",
+            "moduleName": "Klipfit",
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "KleepSimilarProduct",
+                "printedName": "Klipfit.KleepSimilarProduct",
+                "usr": "s:7Klipfit19KleepSimilarProductV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "KleepSimilarProduct",
+                "printedName": "Klipfit.KleepSimilarProduct",
+                "usr": "s:7Klipfit19KleepSimilarProductV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7Klipfit19KleepSimilarProductV2eeoiySbAC_ACtFZ",
+            "mangledName": "$s7Klipfit19KleepSimilarProductV2eeoiySbAC_ACtFZ",
+            "moduleName": "Klipfit",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:7Klipfit19KleepSimilarProductV",
+        "mangledName": "$s7Klipfit19KleepSimilarProductV",
+        "moduleName": "Klipfit",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
         "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
@@ -17159,21 +17565,21 @@
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Flows\/Contollers\/KlipftNavigationController.swift",
       "kind": "StringLiteral",
-      "offset": 1924,
+      "offset": 2355,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Flows\/Contollers\/KlipftNavigationController.swift",
       "kind": "StringLiteral",
-      "offset": 1981,
+      "offset": 2412,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Flows\/Contollers\/KlipftNavigationController.swift",
       "kind": "BooleanLiteral",
-      "offset": 2106,
+      "offset": 2537,
       "length": 4,
       "value": "true"
     },
@@ -17327,14 +17733,14 @@
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Flows\/CustomViews\/InputFieldView.swift",
       "kind": "IntegerLiteral",
-      "offset": 3070,
+      "offset": 3118,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Flows\/CustomViews\/InputFieldView.swift",
       "kind": "IntegerLiteral",
-      "offset": 3075,
+      "offset": 3123,
       "length": 1,
       "value": "6"
     },
@@ -17614,14 +18020,14 @@
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Flows\/Recommendation\/RecommendationViewController.swift",
       "kind": "Dictionary",
-      "offset": 192,
+      "offset": 191,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Flows\/Recommendation\/RecommendationViewController.swift",
       "kind": "Array",
-      "offset": 695,
+      "offset": 693,
       "length": 2,
       "value": "[]"
     },
@@ -17698,7 +18104,14 @@
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Flows\/Routers\/Router.swift",
       "kind": "BooleanLiteral",
-      "offset": 3024,
+      "offset": 780,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Flows\/Routers\/Router.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3549,
       "length": 4,
       "value": "true"
     },
@@ -18097,168 +18510,168 @@
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Flows\/Steps\/StepsLayout.swift",
       "kind": "IntegerLiteral",
-      "offset": 5343,
+      "offset": 5823,
       "length": 1,
       "value": "3"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Flows\/Steps\/StepsLayout.swift",
       "kind": "IntegerLiteral",
-      "offset": 5558,
+      "offset": 6038,
       "length": 1,
       "value": "8"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Flows\/Steps\/StepsLayout.swift",
       "kind": "IntegerLiteral",
-      "offset": 7368,
+      "offset": 7848,
       "length": 2,
       "value": "24"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Flows\/Steps\/StepsLayout.swift",
       "kind": "IntegerLiteral",
-      "offset": 9623,
+      "offset": 10103,
       "length": 2,
       "value": "48"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Flows\/Steps\/StepsLayout.swift",
       "kind": "IntegerLiteral",
-      "offset": 9669,
+      "offset": 10149,
       "length": 2,
       "value": "32"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Flows\/Steps\/StepsLayout.swift",
       "kind": "IntegerLiteral",
-      "offset": 12958,
+      "offset": 13438,
       "length": 2,
       "value": "16"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Flows\/Steps\/StepsLayout.swift",
       "kind": "IntegerLiteral",
-      "offset": 15768,
+      "offset": 16248,
       "length": 1,
       "value": "4"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Flows\/Steps\/StepsLayout.swift",
       "kind": "IntegerLiteral",
-      "offset": 15790,
+      "offset": 16270,
       "length": 1,
       "value": "8"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Flows\/Steps\/StepsLayout.swift",
       "kind": "IntegerLiteral",
-      "offset": 17045,
+      "offset": 17525,
       "length": 2,
       "value": "16"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Flows\/Steps\/StepsLayout.swift",
       "kind": "IntegerLiteral",
-      "offset": 19235,
+      "offset": 19715,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Flows\/Steps\/StepsLayout.swift",
       "kind": "BooleanLiteral",
-      "offset": 19277,
+      "offset": 19757,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Flows\/Steps\/StepsLayout.swift",
       "kind": "BooleanLiteral",
-      "offset": 19657,
+      "offset": 20137,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Flows\/Steps\/StepsLayout.swift",
       "kind": "FloatLiteral",
-      "offset": 19697,
+      "offset": 20177,
       "length": 3,
       "value": "0.6"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Flows\/Steps\/StepsLayout.swift",
       "kind": "Array",
-      "offset": 22323,
+      "offset": 22803,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Flows\/Steps\/StepsLayout.swift",
       "kind": "IntegerLiteral",
-      "offset": 24594,
+      "offset": 25074,
       "length": 1,
       "value": "4"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Flows\/Steps\/StepsLayout.swift",
       "kind": "IntegerLiteral",
-      "offset": 25022,
+      "offset": 25502,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Flows\/Steps\/StepsLayout.swift",
       "kind": "IntegerLiteral",
-      "offset": 25027,
+      "offset": 25507,
       "length": 2,
       "value": "20"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Flows\/Steps\/StepsLayout.swift",
       "kind": "IntegerLiteral",
-      "offset": 25045,
+      "offset": 25525,
       "length": 2,
       "value": "20"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Flows\/Steps\/StepsLayout.swift",
       "kind": "IntegerLiteral",
-      "offset": 25051,
+      "offset": 25531,
       "length": 2,
       "value": "20"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Flows\/Steps\/StepsLayout.swift",
       "kind": "StringLiteral",
-      "offset": 25065,
+      "offset": 25545,
       "length": 22,
       "value": "\"ai.kleep.sdk.journey\""
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Flows\/Steps\/StepsRecommendationViewController.swift",
       "kind": "Dictionary",
-      "offset": 624,
+      "offset": 623,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Flows\/Steps\/StepsRecommendationViewController.swift",
       "kind": "Dictionary",
-      "offset": 784,
+      "offset": 782,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Flows\/Steps\/StepsRecommendationViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 1005,
+      "offset": 1003,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Flows\/Steps\/StepsRecommendationViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 1182,
+      "offset": 1180,
       "length": 1,
       "value": "6"
     },
@@ -18398,91 +18811,91 @@
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Flows\/Steps\/StepsResultView.swift",
       "kind": "Array",
-      "offset": 3024,
+      "offset": 3023,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Flows\/Steps\/StepsResultView.swift",
       "kind": "BooleanLiteral",
-      "offset": 3054,
+      "offset": 3053,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Flows\/Steps\/StepsResultView.swift",
       "kind": "BooleanLiteral",
-      "offset": 3402,
+      "offset": 3401,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Flows\/Steps\/StepsResultView.swift",
       "kind": "BooleanLiteral",
-      "offset": 3443,
+      "offset": 3442,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Flows\/Steps\/StepsResultView.swift",
       "kind": "BooleanLiteral",
-      "offset": 9554,
+      "offset": 9553,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Flows\/Steps\/StepsResultView.swift",
       "kind": "BooleanLiteral",
-      "offset": 13154,
+      "offset": 13152,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Flows\/Steps\/StepsResultView.swift",
       "kind": "BooleanLiteral",
-      "offset": 13341,
+      "offset": 13339,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Flows\/Steps\/StepsResultView.swift",
       "kind": "BooleanLiteral",
-      "offset": 13544,
+      "offset": 13542,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Flows\/Steps\/StepsResultView.swift",
       "kind": "FloatLiteral",
-      "offset": 13584,
+      "offset": 13582,
       "length": 3,
       "value": "0.5"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Flows\/Steps\/StepsResultView.swift",
       "kind": "IntegerLiteral",
-      "offset": 13775,
+      "offset": 13773,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Flows\/Steps\/StepsResultView.swift",
       "kind": "BooleanLiteral",
-      "offset": 13819,
+      "offset": 13817,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Flows\/Steps\/StepsResultView.swift",
       "kind": "FloatLiteral",
-      "offset": 13859,
+      "offset": 13857,
       "length": 3,
       "value": "0.7"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Flows\/Steps\/StepsResultView.swift",
       "kind": "IntegerLiteral",
-      "offset": 13974,
+      "offset": 13972,
       "length": 2,
       "value": "54"
     },
@@ -20010,7 +20423,7 @@
       "kind": "StringLiteral",
       "offset": 784,
       "length": 7,
-      "value": "\"4.6.0\""
+      "value": "\"4.7.0\""
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/LegacyProfileGenderResolver.swift",
@@ -20379,14 +20792,21 @@
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/Telemetry\/JourneyStep.swift",
       "kind": "StringLiteral",
-      "offset": 4167,
+      "offset": 4075,
+      "length": 17,
+      "value": "\"similar_product\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/Telemetry\/JourneyStep.swift",
+      "kind": "StringLiteral",
+      "offset": 4306,
       "length": 14,
       "value": "\"out_of_range\""
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/Telemetry\/JourneyStep.swift",
       "kind": "StringLiteral",
-      "offset": 4245,
+      "offset": 4384,
       "length": 9,
       "value": "\"no_reco\""
     },
@@ -20757,77 +21177,77 @@
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/Theme\/ThemeJourney.swift",
       "kind": "Dictionary",
-      "offset": 4530,
+      "offset": 5264,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/Theme\/ThemeJourney.swift",
       "kind": "Array",
-      "offset": 6115,
+      "offset": 6849,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/Theme\/ThemeJourney.swift",
       "kind": "Array",
-      "offset": 6133,
+      "offset": 6867,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/Theme\/ThemeJourney.swift",
       "kind": "Array",
-      "offset": 6808,
+      "offset": 7542,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/Theme\/ThemeJourney.swift",
       "kind": "IntegerLiteral",
-      "offset": 7790,
+      "offset": 8524,
       "length": 2,
       "value": "75"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/Theme\/ThemeJourney.swift",
       "kind": "IntegerLiteral",
-      "offset": 7803,
+      "offset": 8537,
       "length": 3,
       "value": "140"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/Theme\/ThemeJourney.swift",
       "kind": "IntegerLiteral",
-      "offset": 7812,
+      "offset": 8546,
       "length": 1,
       "value": "5"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/Theme\/ThemeJourney.swift",
       "kind": "Array",
-      "offset": 7924,
+      "offset": 8658,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/Theme\/ThemeJourney.swift",
       "kind": "Array",
-      "offset": 7943,
+      "offset": 8677,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/Theme\/ThemeJourney.swift",
       "kind": "IntegerLiteral",
-      "offset": 8647,
+      "offset": 9381,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/Theme\/ThemeJourney.swift",
       "kind": "Array",
-      "offset": 9930,
+      "offset": 10664,
       "length": 2,
       "value": "[]"
     },
@@ -21040,6 +21460,20 @@
       "offset": 2265,
       "length": 13,
       "value": "\"product_url\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Models\/Network\/Requests\/AvailableSimilarProductsRequest.swift",
+      "kind": "StringLiteral",
+      "offset": 2311,
+      "length": 28,
+      "value": "\"retailer_product_reference\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Models\/Network\/Requests\/AvailableSimilarProductsRequest.swift",
+      "kind": "StringLiteral",
+      "offset": 2372,
+      "length": 28,
+      "value": "\"retailer_variant_reference\""
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Models\/Network\/Requests\/CheckProductRequest.swift",
@@ -21432,6 +21866,20 @@
       "offset": 227,
       "length": 13,
       "value": "\"product_url\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Models\/Network\/Responses\/SimilarProductsResponse.swift",
+      "kind": "StringLiteral",
+      "offset": 273,
+      "length": 28,
+      "value": "\"retailer_product_reference\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Models\/Network\/Responses\/SimilarProductsResponse.swift",
+      "kind": "StringLiteral",
+      "offset": 334,
+      "length": 28,
+      "value": "\"retailer_variant_reference\""
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Models\/Network\/Responses\/SpecificRecommendResponse.swift",
