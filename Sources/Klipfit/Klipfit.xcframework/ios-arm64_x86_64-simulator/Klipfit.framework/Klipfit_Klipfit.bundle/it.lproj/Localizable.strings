@@ -36,7 +36,7 @@ staticPose.women.hip.title = "Seleziona la forma del tuo bacino.";
 staticPose.scanBodyButton.title = "Non siete sicuri? Provate la scansione del corpo";
 
 braShape.braSize.title = "Seleziona la forma del tuo seno";
-braShape.braSize.description = "Consulte o tamanho do seu sutiã.";
+braShape.braSize.description = "Fai riferimento alla taglia del tuo reggiseno.";
 
 braShape.braSize.sizeSystem.title = "Il vostro sistema di taglie";
 braShape.notRespondButton.title = "Preferisco non rispondere";
@@ -50,14 +50,14 @@ rond.title = "Arrotondato";
 fin.title = "Snello";
 large.title = "Largo";
 fines.title = "Piccole";
-moyenes.title = "Médias";
-larges.title = "Largas";
+moyenes.title = "Medie";
+larges.title = "Larghe";
 etroit.title = "Stretto";
 
-videoInstruction.title = "Varredura corporal rápida e precisa";
-videoInstruction.description = "Guiamos você para tirar uma foto de frente e de perfil para analisar sua silhueta.";
+videoInstruction.title = "Scansione del corpo rapida e precisa";
+videoInstruction.description = "Ti guidiamo a scattare una foto di fronte e di profilo per analizzare la tua silhouette.";
 
-instruction.clothes.title = "Use roupas justas ao corpo.";
+instruction.clothes.title = "Indossa abiti aderenti.";
 instruction.light.title = "Scegli un posto ben illuminato.";
 instruction.forwardPose.title = "Posizionati di fronte, poi lateralmente.";
 
@@ -65,7 +65,7 @@ camera.firstStep.title = "Faccia";
 camera.secondStep.title = "Lateralmente";
 camera.frontPose.title = "Fai due passi indietro. Posizionati di fronte.";
 camera.sidePose.title = "Lateralmente";
-camera.scanFigureButton.title = "Digitalize a sua silhueta";
+camera.scanFigureButton.title = "Scansiona la tua silhouette";
 camera.scanFigure.title = "Posa il tuo telefono sul pavimento contro un muro.";
 
 calculationError.title = "Purtroppo si è verificato un errore";
