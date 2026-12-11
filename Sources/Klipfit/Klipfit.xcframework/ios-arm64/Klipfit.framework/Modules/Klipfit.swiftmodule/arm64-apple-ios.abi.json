@@ -11687,7 +11687,7 @@
           {
             "kind": "Function",
             "name": "requestSize",
-            "printedName": "requestSize(productID:retailerName:trackingID:customerID:isShowLoader:handler:)",
+            "printedName": "requestSize(productID:retailerName:trackingID:customerID:isShowLoader:sizeLabels:handler:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -11728,6 +11728,35 @@
                 "usr": "s:Sb"
               },
               {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[Swift.String : Swift.String]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Dictionary",
+                    "printedName": "[Swift.String : Swift.String]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:SD"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
                 "kind": "TypeFunc",
                 "name": "Function",
                 "printedName": "(Klipfit.KleepResult) -> ()",
@@ -11747,8 +11776,8 @@
               }
             ],
             "declKind": "Func",
-            "usr": "s:7KlipfitAAV11requestSize9productID12retailerName08trackingE008customerE012isShowLoader7handlerySS_S3SSbyAA11KleepResultOctF",
-            "mangledName": "$s7KlipfitAAV11requestSize9productID12retailerName08trackingE008customerE012isShowLoader7handlerySS_S3SSbyAA11KleepResultOctF",
+            "usr": "s:7KlipfitAAV11requestSize9productID12retailerName08trackingE008customerE012isShowLoader10sizeLabels7handlerySS_S3SSbSDyS2SGSgyAA11KleepResultOctF",
+            "mangledName": "$s7KlipfitAAV11requestSize9productID12retailerName08trackingE008customerE012isShowLoader10sizeLabels7handlerySS_S3SSbSDyS2SGSgyAA11KleepResultOctF",
             "moduleName": "Klipfit",
             "declAttributes": [
               "Preconcurrency",
@@ -17257,16 +17286,16 @@
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Flows\/CalculationError\/CalculationErrorView.swift",
       "kind": "IntegerLiteral",
-      "offset": 439,
-      "length": 2,
-      "value": "14"
+      "offset": 606,
+      "length": 1,
+      "value": "4"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Flows\/CalculationError\/CalculationErrorView.swift",
       "kind": "IntegerLiteral",
-      "offset": 656,
-      "length": 1,
-      "value": "8"
+      "offset": 671,
+      "length": 2,
+      "value": "14"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Flows\/Camera\/Instructions\/InstructionsView.swift",
@@ -18251,14 +18280,14 @@
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Flows\/Specific\/SpecificJourneySteps.swift",
       "kind": "Array",
-      "offset": 7863,
+      "offset": 8151,
       "length": 72,
       "value": "[\"75\", \"80\", \"85\", \"90\", \"95\", \"100\", \"105\", \"110\", \"115\", \"120\", \"125\"]"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Flows\/Specific\/SpecificJourneySteps.swift",
       "kind": "Array",
-      "offset": 7961,
+      "offset": 8249,
       "length": 61,
       "value": "[\"AA\", \"A\", \"B\", \"C\", \"D\", \"E\", \"F\", \"G\", \"H\", \"I\", \"J\", \"K\"]"
     },
@@ -20423,7 +20452,7 @@
       "kind": "StringLiteral",
       "offset": 784,
       "length": 7,
-      "value": "\"4.7.0\""
+      "value": "\"4.8.0\""
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/LegacyProfileGenderResolver.swift",
@@ -21247,7 +21276,7 @@
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/Theme\/ThemeJourney.swift",
       "kind": "Array",
-      "offset": 10664,
+      "offset": 10858,
       "length": 2,
       "value": "[]"
     },
@@ -21359,42 +21388,42 @@
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Klipfit.swift",
       "kind": "StringLiteral",
-      "offset": 1729,
+      "offset": 1956,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Klipfit.swift",
       "kind": "StringLiteral",
-      "offset": 1782,
+      "offset": 2009,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Klipfit.swift",
       "kind": "BooleanLiteral",
-      "offset": 1835,
+      "offset": 2062,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Klipfit.swift",
       "kind": "Dictionary",
-      "offset": 13078,
+      "offset": 14091,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Klipfit.swift",
       "kind": "IntegerLiteral",
-      "offset": 13139,
+      "offset": 14152,
       "length": 1,
       "value": "5"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Klipfit.swift",
       "kind": "IntegerLiteral",
-      "offset": 13143,
+      "offset": 14156,
       "length": 2,
       "value": "60"
     },
