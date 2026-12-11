@@ -360,7 +360,7 @@ public enum KleepGender : Swift.String, Swift.Sendable {
   @_Concurrency.MainActor @preconcurrency public static let shared: Klipfit
   @_Concurrency.MainActor @preconcurrency public func openSDKfromSwiftUI(productID: Swift.String, trackingID: Swift.String)
   @_Concurrency.MainActor @preconcurrency public func openSDKFrom(productID: Swift.String, trackingID: Swift.String, viewController: UIKit.UIViewController)
-  @_Concurrency.MainActor @preconcurrency public func requestSize(productID: Swift.String, retailerName: Swift.String, trackingID: Swift.String = "", customerID: Swift.String = "", isShowLoader: Swift.Bool = true, handler: @escaping (_ kleepResult: KleepResult) -> Swift.Void)
+  @_Concurrency.MainActor @preconcurrency public func requestSize(productID: Swift.String, retailerName: Swift.String, trackingID: Swift.String = "", customerID: Swift.String = "", isShowLoader: Swift.Bool = true, sizeLabels: [Swift.String : Swift.String]? = nil, handler: @escaping (_ kleepResult: KleepResult) -> Swift.Void)
 }
 extension Klipfit {
   @_Concurrency.MainActor @preconcurrency public func track(eventName: Swift.String, parameters: [Swift.String : Any]? = nil)
