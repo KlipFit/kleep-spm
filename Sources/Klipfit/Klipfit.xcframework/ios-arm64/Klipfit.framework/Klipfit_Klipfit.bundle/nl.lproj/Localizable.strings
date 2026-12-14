@@ -85,6 +85,7 @@ recommendation.smallSizePossible.description = "Voor een meer getailleerd effect
 recommendation.bigSizeNotPossible.description = "Op basis van je lichaamstype zal maat %@ te groot zijn. We raden je aan een kleinere maat te kiezen.";
 recommendation.smallSizeNotPossible.description = "Afhankelijk van je morfologie zal maat %@ te klein zijn. We raden je aan een grotere maat te kiezen.";
 recommendation.noIdealSize.title = "Deze maat is helaas niet beschikbaar.";
+recommendation.sizeNotFound.title = "We hebben je maat voor dit product niet gevonden";
 recommendation.addToCartButton.title = "MAAT %@ TOEVOEGEN AAN WINKELWAGEN";
 recommendation.similarProducts.title = "VERGELIJKBARE PRODUCTEN BESCHIKBAAR IN DEZE MAAT:";
 

@@ -87,6 +87,7 @@ recommendation.smallSizePossible.description = "Para um efeito mais ajustado, es
 recommendation.bigSizeNotPossible.description = "Com base na sua morfologia, o tamanho %@ será muito grande. Sugerimos escolher um tamanho menor.";
 recommendation.smallSizeNotPossible.description = "Com base na sua morfologia, o tamanho %@ será muito pequeno. Sugerimos escolher um tamanho maior.";
 recommendation.noIdealSize.title = "Infelizmente, este tamanho não está disponível.";
+recommendation.sizeNotFound.title = "Não encontrámos o seu tamanho para este produto";
 recommendation.addToCartButton.title = "Adicionar o tamanho %@ ao carrinho";
 recommendation.similarProducts.title = "Produtos similares disponíveis neste tamanho:";
 

@@ -85,6 +85,7 @@ recommendation.smallSizePossible.description = "Για πιο εφαρμοστό
 recommendation.bigSizeNotPossible.description = "Με βάση τον σωματότυπό σας, το μέγεθος %@ θα είναι πολύ μεγάλο. Σας προτείνουμε να επιλέξετε μικρότερο μέγεθος.";
 recommendation.smallSizeNotPossible.description = "Με βάση τον σωματότυπό σας, το μέγεθος %@ θα είναι πολύ μικρό. Σας προτείνουμε να επιλέξετε μεγαλύτερο μέγεθος.";
 recommendation.noIdealSize.title = "Δυστυχώς, αυτό το μέγεθος δεν είναι διαθέσιμο.";
+recommendation.sizeNotFound.title = "Δεν βρήκαμε το μέγεθός σας για αυτό το προϊόν";
 recommendation.addToCartButton.title = "Προσθήκη του μεγέθους %@ στο καλάθι";
 recommendation.similarProducts.title = "Παρόμοια προϊόντα διαθέσιμα σε αυτό το μέγεθος:";
 

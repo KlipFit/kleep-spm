@@ -85,6 +85,7 @@ recommendation.smallSizePossible.description = "Для более облегаю
 recommendation.bigSizeNotPossible.description = "Исходя из вашей фигуры, размер %@ будет слишком велик. Рекомендуем выбрать размер меньше.";
 recommendation.smallSizeNotPossible.description = "Исходя из вашей фигуры, размер %@ будет слишком мал. Рекомендуем выбрать размер больше.";
 recommendation.noIdealSize.title = "К сожалению, этот размер недоступен.";
+recommendation.sizeNotFound.title = "Мы не нашли ваш размер для этого товара";
 recommendation.addToCartButton.title = "Добавить размер %@ в корзину";
 recommendation.similarProducts.title = "Похожие товары, доступные в этом размере:";
 

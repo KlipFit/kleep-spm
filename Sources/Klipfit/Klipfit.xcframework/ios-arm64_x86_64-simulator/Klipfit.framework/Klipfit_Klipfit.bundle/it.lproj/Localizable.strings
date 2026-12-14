@@ -86,6 +86,7 @@ recommendation.smallSizePossible.description = "Per una vestibilità più aderen
 recommendation.bigSizeNotPossible.description = "In base alla tua morfologia, la taglia %@ sarà troppo grande. Ti consigliamo di scegliere una taglia inferiore.";
 recommendation.smallSizeNotPossible.description = "In base alla tua morfologia, la taglia %@ sarà troppo piccola. Ti consigliamo di scegliere una taglia superiore.";
 recommendation.noIdealSize.title = "Questa taglia non è purtroppo disponibile.";
+recommendation.sizeNotFound.title = "Non abbiamo trovato la tua taglia per questo prodotto";
 recommendation.addToCartButton.title = "Aggiungi taglia %@ al carrello";
 recommendation.similarProducts.title = "Prodotti simili disponibili in questa taglia";
 
