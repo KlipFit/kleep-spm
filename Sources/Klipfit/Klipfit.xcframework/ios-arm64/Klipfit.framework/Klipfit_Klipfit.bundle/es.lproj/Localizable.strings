@@ -85,6 +85,7 @@ recommendation.smallSizePossible.description = "Para un efecto más entallado, e
 recommendation.bigSizeNotPossible.description = "Según tu silueta, la talla %@ será demasiado grande. Te recomendamos una talla más pequeña.";
 recommendation.smallSizeNotPossible.description = "Según tu silueta, la talla %@ será demasiado pequeña. Te recomendamos una talla más grande.";
 recommendation.noIdealSize.title = "Lamentablemente, esta talla no está disponible.";
+recommendation.sizeNotFound.title = "No hemos encontrado tu talla para este producto";
 recommendation.addToCartButton.title = "AÑADIR TALLA %@ AL CARRITO";
 recommendation.similarProducts.title = "PRODUCTOS SIMILARES DISPONIBLES EN ESTA TALLA:";
 

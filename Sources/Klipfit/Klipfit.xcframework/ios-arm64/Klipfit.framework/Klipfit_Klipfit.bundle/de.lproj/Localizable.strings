@@ -85,6 +85,7 @@ recommendation.smallSizePossible.description = "Für einen engeren Sitz wählen 
 recommendation.bigSizeNotPossible.description = "Basierend auf Ihrer Körperform wird Größe %@ zu groß sein. Wir empfehlen Ihnen, eine kleinere Größe zu wählen.";
 recommendation.smallSizeNotPossible.description = "Basierend auf Ihrer Körperform wird Größe %@ zu klein sein. Wir empfehlen Ihnen, eine größere Größe zu wählen.";
 recommendation.noIdealSize.title = "Leider ist diese Größe nicht verfügbar.";
+recommendation.sizeNotFound.title = "Wir konnten Ihre Größe für diesen Artikel nicht finden";
 recommendation.addToCartButton.title = "Größe %@ in den Warenkorb legen";
 recommendation.similarProducts.title = "Ähnliche Produkte in dieser Größe verfügbar:";
 

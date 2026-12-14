@@ -85,6 +85,7 @@ recommendation.smallSizePossible.description = "よりスリムなフィット�
 recommendation.bigSizeNotPossible.description = "お客様の体型では、サイズ%@は大きすぎます。小さいサイズをお選びください。";
 recommendation.smallSizeNotPossible.description = "お客様の体型では、サイズ%@は小さすぎます。大きいサイズをお選びください。";
 recommendation.noIdealSize.title = "あいにく、このサイズは現在ご利用いただけません。";
+recommendation.sizeNotFound.title = "この商品では、お客様に合うサイズが見つかりませんでした";
 recommendation.addToCartButton.title = "サイズ%@をカートに追加";
 recommendation.similarProducts.title = "このサイズで購入できる類似商品：";
 

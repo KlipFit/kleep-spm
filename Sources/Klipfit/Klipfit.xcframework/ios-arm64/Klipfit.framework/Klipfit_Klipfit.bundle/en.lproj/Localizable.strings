@@ -85,6 +85,7 @@ recommendation.smallSizePossible.description = "For a slimmer fit, choose size %
 recommendation.bigSizeNotPossible.description = "Based on your body shape, size %@ will be too large. We recommend choosing a smaller size.";
 recommendation.smallSizeNotPossible.description = "Based on your body shape, size %@ will be too small. We recommend choosing a larger size.";
 recommendation.noIdealSize.title = "Unfortunately, this size is unavailable.";
+recommendation.sizeNotFound.title = "We couldn’t find your size for this product";
 recommendation.addToCartButton.title = "Add size %@ to the cart.";
 recommendation.similarProducts.title = "Similar products available in this size:";
 

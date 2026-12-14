@@ -85,6 +85,7 @@ recommendation.smallSizePossible.description = "더 슬림한 핏을 원하시�
 recommendation.bigSizeNotPossible.description = "회원님의 체형에는 %@ 사이즈가 너무 큽니다. 더 작은 사이즈를 선택하시길 권장합니다.";
 recommendation.smallSizeNotPossible.description = "회원님의 체형에는 %@ 사이즈가 너무 작습니다. 더 큰 사이즈를 선택하시길 권장합니다.";
 recommendation.noIdealSize.title = "아쉽게도 이 사이즈는 현재 구매할 수 없습니다.";
+recommendation.sizeNotFound.title = "이 상품에서는 고객님께 맞는 사이즈를 찾지 못했습니다";
 recommendation.addToCartButton.title = "%@ 사이즈를 장바구니에 담기";
 recommendation.similarProducts.title = "이 사이즈로 구매 가능한 비슷한 상품:";
 
