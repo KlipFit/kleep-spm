@@ -6976,6 +6976,20 @@
       },
       {
         "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "Klipfit"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "Klipfit"
+      },
+      {
+        "kind": "Import",
         "name": "UIKit",
         "printedName": "UIKit",
         "declKind": "Import",
@@ -11646,6 +11660,35 @@
                 "accessorKind": "get"
               }
             ]
+          },
+          {
+            "kind": "Function",
+            "name": "setConsent",
+            "printedName": "setConsent(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7KlipfitAAV10setConsentyySbF",
+            "mangledName": "$s7KlipfitAAV10setConsentyySbF",
+            "moduleName": "Klipfit",
+            "declAttributes": [
+              "Preconcurrency",
+              "Custom",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
           },
           {
             "kind": "Var",
@@ -21334,177 +21377,198 @@
       "value": "\"kleep_sdk_product_genders\""
     },
     {
-      "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/DefaultsStorage.swift",
+      "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/Consent\/ConsentAwareDefaults.swift",
+      "kind": "Dictionary",
+      "offset": 612,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/Consent\/ConsentAwareDefaults.swift",
+      "kind": "Dictionary",
+      "offset": 660,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/Consent\/ConsentAwareDefaults.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1532,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/Consent\/ConsentAwareDefaults.swift",
       "kind": "StringLiteral",
-      "offset": 1671,
+      "offset": 2107,
       "length": 19,
       "value": "\"kleep_sdk_user_id\""
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/DefaultsStorage.swift",
       "kind": "StringLiteral",
-      "offset": 1725,
+      "offset": 1736,
       "length": 22,
       "value": "\"kleep_sdk_measure_id\""
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/DefaultsStorage.swift",
       "kind": "StringLiteral",
-      "offset": 1795,
+      "offset": 1806,
       "length": 37,
       "value": "\"kleep_sdk_last_generated_measure_id\""
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/DefaultsStorage.swift",
       "kind": "StringLiteral",
-      "offset": 1878,
+      "offset": 1889,
       "length": 35,
       "value": "\"kleep_sdk_last_used_retailer_name\""
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/DefaultsStorage.swift",
       "kind": "StringLiteral",
-      "offset": 1947,
+      "offset": 1958,
       "length": 20,
       "value": "\"kleep_measure_type\""
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/DefaultsStorage.swift",
       "kind": "StringLiteral",
-      "offset": 2003,
+      "offset": 2014,
       "length": 23,
       "value": "\"kleep_basic_height_ft\""
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/DefaultsStorage.swift",
       "kind": "StringLiteral",
-      "offset": 2064,
+      "offset": 2075,
       "length": 25,
       "value": "\"kleep_basic_height_inch\""
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/DefaultsStorage.swift",
       "kind": "StringLiteral",
-      "offset": 2125,
+      "offset": 2136,
       "length": 23,
       "value": "\"kleep_basic_height_CM\""
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/DefaultsStorage.swift",
       "kind": "StringLiteral",
-      "offset": 2182,
+      "offset": 2193,
       "length": 20,
       "value": "\"kleep_basic_weight\""
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/DefaultsStorage.swift",
       "kind": "StringLiteral",
-      "offset": 2234,
+      "offset": 2245,
       "length": 18,
       "value": "\"kleep_basic_name\""
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/DefaultsStorage.swift",
       "kind": "StringLiteral",
-      "offset": 2286,
+      "offset": 2297,
       "length": 20,
       "value": "\"kleep_basic_gender\""
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/DefaultsStorage.swift",
       "kind": "StringLiteral",
-      "offset": 2337,
+      "offset": 2348,
       "length": 17,
       "value": "\"kleep_basic_age\""
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/DefaultsStorage.swift",
       "kind": "StringLiteral",
-      "offset": 2396,
+      "offset": 2407,
       "length": 30,
       "value": "\"kleep_basic_is_inch_selected\""
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/DefaultsStorage.swift",
       "kind": "StringLiteral",
-      "offset": 2467,
+      "offset": 2478,
       "length": 29,
       "value": "\"kleep_basic_is_lbs_selected\""
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/DefaultsStorage.swift",
       "kind": "StringLiteral",
-      "offset": 2544,
+      "offset": 2555,
       "length": 18,
       "value": "\"kleep_male_belly\""
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/DefaultsStorage.swift",
       "kind": "StringLiteral",
-      "offset": 2592,
+      "offset": 2603,
       "length": 16,
       "value": "\"kleep_male_hip\""
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/DefaultsStorage.swift",
       "kind": "StringLiteral",
-      "offset": 2640,
+      "offset": 2651,
       "length": 18,
       "value": "\"kleep_make_chest\""
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/DefaultsStorage.swift",
       "kind": "StringLiteral",
-      "offset": 2710,
+      "offset": 2721,
       "length": 20,
       "value": "\"kleep_female_belly\""
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/DefaultsStorage.swift",
       "kind": "StringLiteral",
-      "offset": 2762,
+      "offset": 2773,
       "length": 18,
       "value": "\"kleep_female_hip\""
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/DefaultsStorage.swift",
       "kind": "StringLiteral",
-      "offset": 2816,
+      "offset": 2827,
       "length": 23,
       "value": "\"kleep_female_bra_size\""
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/DefaultsStorage.swift",
       "kind": "StringLiteral",
-      "offset": 2874,
+      "offset": 2885,
       "length": 22,
       "value": "\"klpee_female_bra_cup\""
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/DefaultsStorage.swift",
       "kind": "StringLiteral",
-      "offset": 2956,
+      "offset": 2967,
       "length": 18,
       "value": "\"kleep_country_id\""
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/DefaultsStorage.swift",
       "kind": "StringLiteral",
-      "offset": 3024,
+      "offset": 3035,
       "length": 21,
       "value": "\"kleep_front_put_url\""
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/DefaultsStorage.swift",
       "kind": "StringLiteral",
-      "offset": 3078,
+      "offset": 3089,
       "length": 20,
       "value": "\"kleep_side_put_url\""
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/DefaultsStorage.swift",
       "kind": "StringLiteral",
-      "offset": 3132,
+      "offset": 3143,
       "length": 24,
       "value": "\"kleep_sdk_answers_sent\""
     },
@@ -21539,63 +21603,63 @@
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/Experiment\/HoldoutGate.swift",
       "kind": "StringLiteral",
-      "offset": 1623,
+      "offset": 1708,
       "length": 10,
       "value": "\"kleep_ab\""
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/Experiment\/HoldoutGate.swift",
       "kind": "StringLiteral",
-      "offset": 1666,
+      "offset": 1751,
       "length": 23,
       "value": "\"kleep_ab_anonymous_id\""
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/Experiment\/HoldoutGate.swift",
       "kind": "StringLiteral",
-      "offset": 1721,
+      "offset": 1806,
       "length": 15,
       "value": "\"ab_assignment\""
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/Experiment\/HoldoutGate.swift",
       "kind": "Dictionary",
-      "offset": 2527,
+      "offset": 2612,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/Experiment\/HoldoutGate.swift",
       "kind": "Array",
-      "offset": 2570,
+      "offset": 2655,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/Experiment\/HoldoutGate.swift",
       "kind": "Dictionary",
-      "offset": 2630,
+      "offset": 2715,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/Experiment\/HoldoutGate.swift",
       "kind": "Dictionary",
-      "offset": 2771,
+      "offset": 2856,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/Experiment\/HoldoutGate.swift",
       "kind": "IntegerLiteral",
-      "offset": 2824,
+      "offset": 2909,
       "length": 1,
       "value": "5"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/Experiment\/HoldoutGate.swift",
       "kind": "IntegerLiteral",
-      "offset": 2828,
+      "offset": 2913,
       "length": 2,
       "value": "60"
     },
@@ -22079,8 +22143,8 @@
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/KleepGlobalConstants.swift",
       "kind": "StringLiteral",
       "offset": 784,
-      "length": 7,
-      "value": "\"4.9.0\""
+      "length": 8,
+      "value": "\"4.10.0\""
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/LegacyProfileGenderResolver.swift",
@@ -22309,35 +22373,49 @@
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/StorageService.swift",
       "kind": "StringLiteral",
-      "offset": 974,
+      "offset": 1067,
       "length": 6,
       "value": "\"momd\""
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/StorageService.swift",
       "kind": "StringLiteral",
-      "offset": 1082,
+      "offset": 1175,
       "length": 22,
       "value": "\"Unable to load model\""
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/StorageService.swift",
       "kind": "StringLiteral",
-      "offset": 1401,
+      "offset": 1670,
       "length": 46,
       "value": "\"Unresolved error \""
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/StorageService.swift",
       "kind": "StringLiteral",
-      "offset": 1427,
+      "offset": 1696,
       "length": 1,
       "value": "\", \""
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/StorageService.swift",
       "kind": "StringLiteral",
-      "offset": 1446,
+      "offset": 1715,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/StorageService.swift",
+      "kind": "StringLiteral",
+      "offset": 2498,
+      "length": 27,
+      "value": "\"Unresolved error \""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/StorageService.swift",
+      "kind": "StringLiteral",
+      "offset": 2524,
       "length": 2,
       "value": "\"\""
     },
@@ -22414,98 +22492,98 @@
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/Telemetry\/HyperDXExporter.swift",
       "kind": "Array",
-      "offset": 2612,
+      "offset": 2650,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/Telemetry\/HyperDXExporter.swift",
       "kind": "Dictionary",
-      "offset": 2658,
+      "offset": 2696,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/Telemetry\/HyperDXExporter.swift",
       "kind": "IntegerLiteral",
-      "offset": 2689,
+      "offset": 2727,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/Telemetry\/HyperDXExporter.swift",
       "kind": "BooleanLiteral",
-      "offset": 2721,
+      "offset": 2759,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/Telemetry\/HyperDXExporter.swift",
       "kind": "BooleanLiteral",
-      "offset": 2762,
+      "offset": 2800,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/Telemetry\/HyperDXExporter.swift",
       "kind": "StringLiteral",
-      "offset": 3473,
+      "offset": 3511,
       "length": 24,
       "value": "\"ai.kleep.sdk.telemetry\""
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/Telemetry\/HyperDXExporter.swift",
       "kind": "IntegerLiteral",
-      "offset": 9523,
+      "offset": 9755,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/Telemetry\/HyperDXExporter.swift",
       "kind": "IntegerLiteral",
-      "offset": 9577,
+      "offset": 9809,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/Telemetry\/HyperDXExporter.swift",
       "kind": "BooleanLiteral",
-      "offset": 9625,
+      "offset": 9857,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/Telemetry\/HyperDXExporter.swift",
       "kind": "IntegerLiteral",
-      "offset": 9942,
+      "offset": 10174,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/Telemetry\/HyperDXExporter.swift",
       "kind": "StringLiteral",
-      "offset": 9975,
+      "offset": 10207,
       "length": 6,
       "value": "\"POST\""
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/Telemetry\/HyperDXExporter.swift",
       "kind": "StringLiteral",
-      "offset": 10007,
+      "offset": 10239,
       "length": 18,
       "value": "\"application\/json\""
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/Telemetry\/HyperDXExporter.swift",
       "kind": "StringLiteral",
-      "offset": 10047,
+      "offset": 10279,
       "length": 14,
       "value": "\"Content-Type\""
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/Telemetry\/HyperDXExporter.swift",
       "kind": "StringLiteral",
-      "offset": 10122,
+      "offset": 10354,
       "length": 15,
       "value": "\"authorization\""
     },
@@ -22582,35 +22660,35 @@
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/Telemetry\/JourneyTracker.swift",
       "kind": "BooleanLiteral",
-      "offset": 1677,
+      "offset": 1866,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/Telemetry\/JourneyTracker.swift",
       "kind": "BooleanLiteral",
-      "offset": 1706,
+      "offset": 1895,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/Telemetry\/JourneyTracker.swift",
       "kind": "Array",
-      "offset": 2033,
+      "offset": 2222,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/Telemetry\/JourneyTracker.swift",
       "kind": "Dictionary",
-      "offset": 2417,
+      "offset": 2606,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Helper\/Telemetry\/JourneyTracker.swift",
       "kind": "StringLiteral",
-      "offset": 15316,
+      "offset": 15505,
       "length": 2,
       "value": "\"\""
     },
@@ -23289,63 +23367,63 @@
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Klipfit.swift",
       "kind": "StringLiteral",
-      "offset": 4786,
+      "offset": 5890,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Klipfit.swift",
       "kind": "StringLiteral",
-      "offset": 4839,
+      "offset": 5943,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Klipfit.swift",
       "kind": "BooleanLiteral",
-      "offset": 4951,
+      "offset": 6055,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Klipfit.swift",
       "kind": "StringLiteral",
-      "offset": 6069,
+      "offset": 7173,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Klipfit.swift",
       "kind": "StringLiteral",
-      "offset": 6122,
+      "offset": 7226,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Klipfit.swift",
       "kind": "BooleanLiteral",
-      "offset": 6234,
+      "offset": 7338,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Klipfit.swift",
       "kind": "Dictionary",
-      "offset": 21685,
+      "offset": 22789,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Klipfit.swift",
       "kind": "IntegerLiteral",
-      "offset": 21746,
+      "offset": 22850,
       "length": 1,
       "value": "5"
     },
     {
       "filePath": "\/Users\/runner\/work\/kleep-ios\/kleep-ios\/Sources\/Klipfit\/Klipfit.swift",
       "kind": "IntegerLiteral",
-      "offset": 21750,
+      "offset": 22854,
       "length": 2,
       "value": "60"
     },

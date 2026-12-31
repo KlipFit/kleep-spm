@@ -358,6 +358,7 @@ public enum KleepGender : Swift.String, Swift.Sendable {
 @preconcurrency @_Concurrency.MainActor public struct Klipfit {
   public typealias SizeBlock = (_ size: Swift.String) -> Swift.Void
   @_Concurrency.MainActor @preconcurrency public static let shared: Klipfit
+  @_Concurrency.MainActor @preconcurrency public func setConsent(_ granted: Swift.Bool)
   @_spi(Kleep) @_Concurrency.MainActor @preconcurrency public var useRetailerTheme: Swift.Bool {
     @_spi(Kleep) get
     @_spi(Kleep) nonmutating set
