@@ -358,6 +358,7 @@ public enum KleepGender : Swift.String, Swift.Sendable {
 @preconcurrency @_Concurrency.MainActor public struct Klipfit {
   public typealias SizeBlock = (_ size: Swift.String) -> Swift.Void
   @_Concurrency.MainActor @preconcurrency public static let shared: Klipfit
+  @_Concurrency.MainActor @preconcurrency public func setConsent(_ granted: Swift.Bool)
   @_Concurrency.MainActor @preconcurrency public func setPersonalFit(_ fit: KleepPersonalFit?, productID: Swift.String)
   @_Concurrency.MainActor @preconcurrency public func personalFit(productID: Swift.String) -> KleepPersonalFit?
   @_Concurrency.MainActor @preconcurrency public func prefetch(retailerName: Swift.String, language: KleepLanguageCode? = nil)
